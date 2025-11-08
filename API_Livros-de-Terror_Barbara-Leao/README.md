@@ -1,62 +1,29 @@
-# Spring Boot Activity — Completed During Mentorship
+# 🕸️ API de Livros de Terror  
+**Atividade Spring Boot — Concluída para atividade avaliativa de Java**
 
-Note (Context): I completed this activity after I was no longer a student of the professor. It was built during a mentorship session to support the students who attended.
+> Esta atividade foi desenvolvida após aula de Spring Boot, com intuito de prática e melhor adesão do conhecimento visto.
 
-## Overview
-Simple Spring Boot API to list horror books. Data is loaded from a JSON file and kept in memory.
+## 📖 Visão Geral  
+API simples desenvolvida em **Spring Boot** para listar livros de terror.  
+Os dados são carregados a partir de um arquivo **JSON** localizado no diretório `resources/data` e mantidos **em memória** durante a execução da aplicação.
 
-## Requirements
-- `Java 21` and `Maven 3.9+`
-- IntelliJ IDEA (optional) with SDK set to `Java 21`
 
-## Technologies
-- Spring Boot `3.3.4`
-- Jackson (for JSON parsing)
+## ⚙️ Requisitos  
+- **Java 21**  
+- **Maven 3.9+**  
+- **IntelliJ IDEA** (opcional, com SDK configurado para Java 21)
 
-## Project Structure
-- `pom.xml`
-- `src/main/java/br/com/fecaf/App.java`
-- `src/main/java/br/com/fecaf/model/LivroDeTerror.java`
-- `src/main/java/br/com/fecaf/controller/LivrosController.java`
-- `src/main/resources/application.properties`
-- `src/main/resources/data/livros.json`
 
-## How to Run
-- Maven:
-  - `mvn spring-boot:run`
-- IntelliJ IDEA:
-  - Open the project and run the class `br.com.fecaf.App`.
-  - Check the console for messages like `Started App` and the port (`8080`).
+## 🧩 Tecnologias Utilizadas  
+- **Spring Boot 3.3.4**  
+- **Jackson** (para leitura e mapeamento do arquivo JSON)  
+- **Maven** (gerenciamento de dependências e build)  
 
-## Endpoints
-- `GET /api/v1/livros/listarTodosOsLivros` — lists all books
-- `GET /api/v1/livros/{id}` — fetches a book by ID
 
-### Quick Tests
-- PowerShell/curl:
-  - `curl http://localhost:8080/api/v1/livros/listarTodosOsLivros`
-  - `curl http://localhost:8080/api/v1/livros/1`
+## 🗂️ Estrutura do Projeto  
 
-## Seed Data
-- Loaded from `classpath:data/livros.json` via `@PostConstruct` in the controller.
-- Contains 10 realistic records with attributes: `id`, `titulo`, `autor`, `anoPublicacao`, `genero`, `paginas`, `editora`, `idioma`, `classificacao`, `sinopse`.
 
-## Model (Entity)
-- `LivroDeTerror` with 10 attributes.
-- All getters and setters implemented.
-- `toString()` overridden.
-
-## CORS
-- Enabled for all domains using `@CrossOrigin("*")` in the controller.
-
-## Configuration
-- `src/main/resources/application.properties`:
-  - `spring.application.name=nome7`
-  - Uncomment `server.port=8080` if you want to change the port.
-
-## Delivery Structure (example)
-```
-projeto-api-terror/
+API_Livros-de-Terror_Barbara-Leao/
 ├── pom.xml
 ├── README.md
 └── src/
@@ -67,14 +34,14 @@ projeto-api-terror/
         │       ├── model/
         │       │   └── LivroDeTerror.java
         │       └── controller/
-        │           └── LivrosController.java
+        │           └── LivroDeTerrorController.java
         └── resources/
             ├── application.properties
             └── data/
                 └── livros.json
-```
 
-## Build
-- `mvn clean package`
 
-- Run the JAR: `java -jar target/projeto-api-terror-0.0.1-SNAPSHOT.jar`
+## 🧾 Observações Finais  
+- Projeto desenvolvido para fins acadêmicos.  
+- Todos os dados são estáticos e armazenados apenas em memória.  
+- Ideal como exemplo introdutório de API REST com Spring Boot.
